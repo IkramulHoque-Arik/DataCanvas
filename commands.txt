@@ -1,0 +1,6 @@
+python project.py inspect students.csv
+python project.py stats students.csv
+python project.py quality students.csv
+python project.py graph students.csv --type scatter --x GPA --y Score --color Department
+python project.py visualize students.csv --all --output charts/
+python project.py report students.csv --output results/

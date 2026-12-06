@@ -1,0 +1,28 @@
+DataCanvas test dataset: University Student Performance
+
+Files
+-----
+students_clean.csv
+  200 records, 11 columns, no intentional missing values or duplicate rows.
+  Use this as the baseline dataset.
+
+students_with_quality_issues.csv
+  203 rows, 11 columns. Includes intentional quality issues for testing:
+  - 8 missing cells across different columns
+  - 3 duplicated records appended to the dataset
+  - Study_Hours extremes (18.0 and 0.0)
+  - One unusually low Final_Score (2)
+
+Columns
+-------
+Student_ID, Gender, Department, Age, Study_Hours,
+Attendance_Percentage, Assignment_Score, Midterm_Score,
+Final_Score, Internet_Access, Extracurricular
+
+Notes
+-----
+- Synthetic data only; no real student information is included.
+- Scores are bounded from 0 to 100; attendance is represented as a percentage.
+- The intentionally extreme observations are for testing, not necessarily errors.
+- The dirty file contains 203 rows because three full duplicate rows are appended.
+- Random seed: 20261206 (generation is reproducible).

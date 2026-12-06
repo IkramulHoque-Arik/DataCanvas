@@ -1,0 +1,53 @@
+Name,Age,Gender,Department,GPA,Attendance,Score,City
+Alice Johnson,20,Female,Computer Science,3.8,92,88,Dhaka
+Bob Smith,22,Male,Engineering,3.2,78,74,Chittagong
+Carol White,21,Female,Mathematics,3.9,95,91,Dhaka
+David Brown,23,Male,Physics,2.7,65,61,Rajshahi
+Eve Davis,20,Female,Computer Science,3.5,88,85,Dhaka
+Frank Wilson,24,Male,Engineering,3.0,70,68,Khulna
+Grace Lee,22,Female,Mathematics,4.0,98,95,Dhaka
+Henry Martinez,21,Male,Physics,2.5,60,55,Chittagong
+Isabella Anderson,20,Female,Computer Science,3.7,91,87,Dhaka
+James Taylor,23,Male,Engineering,3.3,75,72,Sylhet
+Karen Jackson,22,Female,Mathematics,3.6,85,82,Dhaka
+Liam Harris,21,Male,Computer Science,2.9,68,65,Chittagong
+Maria Clark,20,Female,Physics,3.4,82,79,Dhaka
+Nathan Lewis,24,Male,Engineering,3.1,72,70,Rajshahi
+Olivia Robinson,22,Female,Computer Science,3.8,93,89,Dhaka
+Peter Walker,21,Male,Mathematics,3.0,69,67,Khulna
+Quinn Hall,23,Female,Engineering,3.5,87,83,Dhaka
+Ryan Young,20,Male,Physics,2.8,63,60,Chittagong
+Sophia Allen,22,Female,Computer Science,3.9,96,92,Dhaka
+Thomas King,24,Male,Mathematics,3.2,76,73,Sylhet
+Uma Scott,21,Female,Engineering,3.6,89,86,Dhaka
+Victor Green,23,Male,Computer Science,2.6,61,58,Rajshahi
+Wendy Adams,20,Female,Physics,3.7,92,88,Dhaka
+Xavier Baker,22,Male,Engineering,3.4,81,78,Chittagong
+Yara Gonzalez,21,Female,Mathematics,3.8,94,90,Dhaka
+Zack Nelson,24,Male,Computer Science,3.1,74,71,Khulna
+Amy Carter,22,Female,Physics,3.5,86,83,Dhaka
+Brian Mitchell,21,Male,Engineering,2.9,67,64,Chittagong
+Clara Perez,20,Female,Computer Science,4.0,99,96,Dhaka
+Daniel Roberts,23,Male,Mathematics,3.3,77,75,Sylhet
+Emily Turner,22,Female,Physics,3.6,88,85,Dhaka
+Franklin Phillips,21,Male,Engineering,3.0,71,69,Rajshahi
+Grace Campbell,20,Female,Computer Science,3.8,93,89,Dhaka
+Henry Parker,24,Male,Mathematics,2.7,62,59,Chittagong
+Iris Evans,22,Female,Physics,3.5,85,82,Dhaka
+Jack Edwards,21,Male,Computer Science,3.2,78,75,Dhaka
+Kate Collins,23,Female,Engineering,3.9,96,92,Khulna
+Leo Stewart,20,Male,Mathematics,3.4,83,80,Dhaka
+Mia Sanchez,22,Female,Computer Science,3.1,73,70,Chittagong
+Noah Morris,24,Male,Physics,3.7,91,87,Dhaka
+,25,Male,Engineering,3.3,,72,Dhaka
+Paula Rogers,21,Female,Computer Science,3.0,69,67,
+Quinn Reed,23,Male,Mathematics,3.6,87,84,Dhaka
+Rachel Cook,20,Female,Physics,3.8,93,89,Dhaka
+Sam Morgan,22,Male,Engineering,2.8,64,61,Sylhet
+Tina Bell,21,Female,Computer Science,4.0,98,95,Dhaka
+Ursula Murphy,24,Male,Mathematics,3.2,76,73,Rajshahi
+Victor Bailey,22,Female,Physics,3.5,86,83,Dhaka
+Walter Rivera,21,Male,Engineering,3.3,79,76,Chittagong
+Xena Cooper,23,Female,Computer Science,3.7,92,88,Dhaka
+Yusuf Richardson,20,Male,Mathematics,3.0,70,68,Dhaka
+Zara Cox,22,Female,Physics,3.4,82,79,Khulna

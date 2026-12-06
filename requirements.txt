@@ -1,0 +1,15 @@
+# DataCanvas — Required dependencies
+#
+# Install all with:   pip install -r requirements.txt
+#
+# Core (stdlib only — no install needed):
+#   csv, statistics, argparse, os, sys, math, datetime, unittest
+
+# Visualization
+matplotlib>=3.7.0
+
+# Numerical operations (optional, used for advanced analysis)
+numpy>=1.24.0
+
+# PDF report generation
+reportlab>=4.0.0
